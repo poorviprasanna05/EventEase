@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary-pink: #ec4899;
+    --color-soft-pink: #f8bbd0;
+    --color-very-light-pink: #fff1f5;
+    --color-white: #ffffff;
+    --color-dark-text: #29212b;
+    --color-secondary-text: #716773;
+    --color-border-pink: #f3dce7;
+  }
+
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-dark-text);
+  }
+}
